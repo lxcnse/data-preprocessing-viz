@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pdf
+lab1-dashboard-energia/data/raw/
